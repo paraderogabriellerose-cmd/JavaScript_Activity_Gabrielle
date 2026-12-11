@@ -1,0 +1,93 @@
+
+/* General styling for the whole webpage */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dbeafe, #e9d5ff);
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header design */
+header {
+    background: linear-gradient(to right, #2563eb, #7c3aed);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main content area */
+main {
+    padding: 40px 20px;
+}
+
+/* Personal information container */
+.info-container {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.info-container h2 {
+    color: #5b21b6;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Student information */
+.info {
+    background-color: #f3f4f6;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.info p {
+    font-size: 17px;
+    padding: 8px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.info strong {
+    color: #1d4ed8;
+}
+
+/* Footer design */
+footer {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* Make the webpage responsive on smaller screens */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .info-container {
+        padding: 20px;
+    }
+
+    .info p {
+        font-size: 15px;
+    }
+}
